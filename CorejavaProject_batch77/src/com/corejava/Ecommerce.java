@@ -3,32 +3,21 @@ import java.util.*;
 
 public class Ecommerce {
 
+	static int x =2;
+	int y=3 ;
+	static {
+		x*=4;
+	}
+	{
+		y+=x;
+		x++;
+	}
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		Scanner sc = new Scanner(System.in);
-		int n = sc.nextInt();
-		int[] a = new int[n];
-		int[] temp = new int[n];
-		for(int i= 0;i<n;i++) {
-			a[i] = sc.nextInt();
-		}
-		for(int i= 0;i<n;i++) {
-			temp[i] = a[i];
-			
-			for(int j = i + 1;j<n;j++) {
-				
-			if(a[j] <= a[i]) {
-				temp[i] =a[i] - a[j];
-				break;
-			}
-			}
-		}
-		for(int i = 0;i<n;i++) {
-			System.out.print(" "+temp[i]);
-		}
-//		System.out.println(Arrays.toString(temp));
-
-
+		// TODO Auto-generated method stu
+		Ecommerce e = new Ecommerce();
+		Ecommerce e1 = new Ecommerce();
+		System.out.println(x+" "+e.y+" "+e1.y);
+		
 	}
 
 }
